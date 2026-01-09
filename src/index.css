@@ -1,0 +1,9 @@
+:root {
+  --primary: #1aa987;      /* sidebar, buttons */
+  --primary-dark: #148a6f;
+  --bg-light: #f6f8fa;
+  --bg-white: #ffffff;
+  --text-dark: #1f2937;
+  --text-muted: #6b7280;
+  --border-light: #e5e7eb;
+}
